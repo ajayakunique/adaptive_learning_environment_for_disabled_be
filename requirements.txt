@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+mysql-connector-python
+requests
+pydantic
+pydantic[email]
+Pillow
+transformers
+torch
+python-multipart
